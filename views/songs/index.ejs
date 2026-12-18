@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>アイドル楽曲コレクション</title>
+</head>
+<body>
+  <h1>🎵 Idol Music Collection</h1>
+  <p>お気に入りのアイドル楽曲を管理しよう！</p>
+
+  <h2>楽曲一覧</h2>
+
+  <a href="/songs/create">楽曲を追加する</a>
+
+  <ul>
+    <% songs.forEach((song) => { %>
+      <li>
+        <a href="/songs/<%= song.id %>">
+          <%= song.title %>
+        </a>
+        - <%= song.artist %>
+        （雰囲気：<%= song.mood %>）
+
+        <% if (song.isFavorite) { %>
+          ❤️
+        <% } %>
+      </li>
+    <% }); %>
+  </ul>
+
+  <a href="/songs/recommend">気分別おすすめを見る</a>
+</body>
+</html>
