@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>タスクの新規登録</title>
+</head>
+<body>
+  <h1>新しいタスクを追加</h1>
+
+  <form action="/tasks" method="POST">
+    <p>
+      タスク名：
+      <input type="text" name="title" required>
+    </p>
+
+    <p>
+      説明：
+      <textarea name="description"></textarea>
+    </p>
+
+    <p>
+      期限：
+      <input type="date" name="dueDate">
+    </p>
+
+    <p>
+      優先度：
+      <select name="priority">
+        <option value="高">高</option>
+        <option value="中">中</option>
+        <option value="低">低</option>
+      </select>
+    </p>
+
+    <p>
+      進捗状況：
+      <select name="status">
+        <option value="未着手">未着手</option>
+        <option value="進行中">進行中</option>
+        <option value="完了">完了</option>
+      </select>
+    </p>
+
+    <button type="submit">登録</button>
+  </form>
+
+  <a href="/tasks">一覧に戻る</a>
+</body>
+</html>

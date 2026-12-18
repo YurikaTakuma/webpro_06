@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>タスク詳細</title>
+</head>
+<body>
+  <h1>タスク詳細</h1>
+
+  <h2><%= task.title %></h2>
+
+  <p>説明：<%= task.description %></p>
+  <p>期限：<%= task.dueDate %></p>
+  <p>優先度：<%= task.priority %></p>
+  <p>進捗状況：<%= task.status %></p>
+
+  <a href="/tasks/edit/<%= task.id %>">編集</a>
+
+  <a href="/tasks/delete/<%= task.id %>"
+     onclick="return confirm('本当に削除しますか？')">
+    削除
+  </a>
+
+  <br>
+  <a href="/tasks">一覧に戻る</a>
+</body>
+</html>

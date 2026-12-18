@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>タスクの編集</title>
+</head>
+<body>
+  <h1>タスクの編集</h1>
+
+  <form action="/tasks/update/<%= task.id %>" method="POST">
+    <p>
+      タスク名：
+      <input type="text" name="title" value="<%= task.title %>" required>
+    </p>
+
+    <p>
+      説明：
+      <textarea name="description"><%= task.description %></textarea>
+    </p>
+
+    <p>
+      期限：
+      <input type="date" name="dueDate" value="<%= task.dueDate %>">
+    </p>
+
+    <p>
+      優先度：
+      <select name="priority">
+        <option value="高" <%= task.priority === "高" ? "selected" : "" %>>高</option>
+        <option value="中" <%= task.priority === "中" ? "selected" : "" %>>中</option>
+        <option value="低" <%= task.priority === "低" ? "selected" : "" %>>低</option>
+      </select>
+    </p>
+
+    <p>
+      進捗状況：
+      <select name="status">
+        <option value="未着手" <%= task.status === "未着手" ? "selected" : "" %>>未着手</option>
+        <option value="進行中" <%= task.status === "進行中" ? "selected" : "" %>>進行中</option>
+        <option value="完了" <%= task.status === "完了" ? "selected" : "" %>>完了</option>
+      </select>
+    </p>
+
+    <button type="submit">更新</button>
+  </form>
+
+  <a href="/tasks/<%= task.id %>">詳細に戻る</a>
+</body>
+</html>
