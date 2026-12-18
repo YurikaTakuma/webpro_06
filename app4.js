@@ -190,18 +190,18 @@ let songs = [
     title: "あの子コンプレックス",
     artist: "＝LOVE",
     releaseYear: 2022,
-    mood: "ポップ",
+    mood: "エモい",
     isFavorite: true,
-    memo: "明るく元気な曲"
+    memo: "イコラブといえばキラキラソングが定番ですが，切ない失恋ソングもいいんですよ．"
   },
   {
     id: 2,
     title: "ロックスター様",
     artist: "≒joy",
     releaseYear: 2026,
-    mood: "エモい",
+    mood: "かっこいい",
     isFavorite: false,
-    memo: "切ない雰囲気の曲"
+    memo: "イコラブの妹分のニアジョイの最新シングルです．過去最高売り上げを記録しており，勢いがあるアイドル．"
   },
   {
     id: 3,
@@ -210,7 +210,7 @@ let songs = [
     releaseYear: 2026,
     mood: "かっこいい",
     isFavorite: true,
-    memo: "ダンスが印象的な曲"
+    memo: "イコラブの妹分ノイミーの楽曲．グループで一番バズった曲でしょう．"
   },
   {
     id: 4,
@@ -219,17 +219,17 @@ let songs = [
     releaseYear: 2025,
     mood: "かわいい",
     isFavorite: false,
-    memo: "かわいらしい曲"
+    memo: "キューストの記念すべきデビュー曲！振り付けも真似しやすくて耳に残るサウンドが印象的です．"
   },
   {
     id: 5,
     title: "わたしの一番かわいいところ",
     artist: "FRUITS ZIPPER",
     releaseYear: 2022,
-    mood: "落ち着く",
+    mood: "かわいい",
     isFavorite: false,
-    memo: "ゆったり聴ける曲"
-  }
+    memo: "フルーツジッパーの記念すべきデビュー曲！事務所に光を与えた曲ですね．"
+  },
 {
     id: 6,
     title: "Yes!東京",
@@ -237,16 +237,16 @@ let songs = [
     releaseYear: 2026,
     mood: "ポップ",
     isFavorite: true,
-    memo: "明るく元気な曲"
+    memo: "Ebidanの15周年記念ソングとして制作されたにも関わらず，ミリオンヒット．紅白見てください．"
   },
   {
     id: 7,
     title: "3XL",
     artist: "Number_i",
     releaseYear: 2026,
-    mood: "エモい",
+    mood: "かわいい",
     isFavorite: false,
-    memo: "切ない雰囲気の曲"
+    memo: "癖強い曲しか出してないイメージだけど，そんなことないよ．"
   },
   {
     id: 8,
@@ -255,7 +255,7 @@ let songs = [
     releaseYear: 2025,
     mood: "かっこいい",
     isFavorite: true,
-    memo: "ダンスが印象的な曲"
+    memo: "煽りも含めて，ライブ受けがいい曲．もはや地下アイドルではありません．"
   },
   {
     id: 9,
@@ -264,7 +264,7 @@ let songs = [
     releaseYear: 2025,
     mood: "かわいい",
     isFavorite: false,
-    memo: "かわいらしい曲"
+    memo: "カラオケで盛り上がる曲☝️早口パートが癖になります．"
   },
   {
     id: 10,
@@ -273,16 +273,16 @@ let songs = [
     releaseYear: 2001,
     mood: "落ち着く",
     isFavorite: false,
-    memo: "ゆったり聴ける曲"
-  }
+    memo: "メンヘラクリスマスソング"
+  },
   {
     id: 11,
     title: "ダイヤモンドスマイル",
     artist: "なにわ男子",
     releaseYear: 2022,
-    mood: "ポップ",
+    mood: "エモい",
     isFavorite: true,
-    memo: "明るく元気な曲"
+    memo: "ジャニーズの血を存分に味わえる楽曲．キラキラしすぎて眩しい．"
   },
   {
     id: 12,
@@ -291,34 +291,34 @@ let songs = [
     releaseYear: 2020,
     mood: "エモい",
     isFavorite: false,
-    memo: "切ない雰囲気の曲"
+    memo: "疾走感があってドラマの主題歌にしてはできすぎてますね．"
   },
   {
     id: 13,
     title: "シンデレラガール",
     artist: "king & prince",
-    releaseYear: 2029,
-    mood: "かっこいい",
+    releaseYear: 2018,
+    mood: "落ち着く",
     isFavorite: true,
-    memo: "ダンスが印象的な曲"
+    memo: "キンプリのデビュー曲．これ以上のデビュー曲はないです．"
   },
   {
     id: 14,
     title: "DEAR MY LOVER",
     artist: "Hey! Say! JUMP",
     releaseYear: 2023,
-    mood: "かわいい",
+    mood: "エモい",
     isFavorite: false,
-    memo: "かわいらしい曲"
+    memo: "何年経ってもキラキラを与えてくれてありがとう．"
   },
   {
     id: 15,
     title: "ラブリーズン",
     artist: "原因は自分にある．",
     releaseYear: 2026,
-    mood: "落ち着く",
+    mood: "かっこいい",
     isFavorite: false,
-    memo: "ゆったり聴ける曲"
+    memo: "今来てるげんじぶ！いまだに何故大衆受けしてるのかわかりません．"
   },
   {
     id: 16,
@@ -327,43 +327,43 @@ let songs = [
     releaseYear: 2026,
     mood: "ポップ",
     isFavorite: true,
-    memo: "明るく元気な曲"
+    memo: "M!LKといえば流行った曲しかないやろみたいなイメージだと思いますが，王道キラキラもできるんですよ．"
   },
   {
     id: 17,
     title: "初恋サイダー",
     artist: "Buono!",
     releaseYear: 2012,
-    mood: "エモい",
+    mood: "かわいい",
     isFavorite: false,
-    memo: "切ない雰囲気の曲"
+    memo: "リバイラルヒットとはこのこと．当時に知りたかったです．"
   },
   {
     id: 18,
-    title: "ミチシルベ",
+    title: "PERIOD.",
     artist: "IMP.",
-    releaseYear: 2024,
-    mood: "かっこいい",
+    releaseYear: 2026,
+    mood: "落ち着く",
     isFavorite: true,
-    memo: "ダンスが印象的な曲"
+    memo: "IMP.初のバラード曲．これからの冬にぴったりです．"
   },
   {
     id: 19,
     title: "One Love",
     artist: "嵐",
     releaseYear: 2025,
-    mood: "かわいい",
+    mood: "エモい",
     isFavorite: false,
-    memo: "かわいらしい曲"
+    memo: "王道キラキラを与えてくれてたのって嵐なんですね．今までありがとう．"
   },
   {
     id: 20,
-    title: "青春アミーゴ",
-    artist: "修二と彰",
-    releaseYear: 2005,
+    title: "わたし",
+    artist: "SixTONES",
+    releaseYear: 2022,
     mood: "落ち着く",
     isFavorite: false,
-    memo: "ゆったり聴ける曲"
+    memo: "SixTONESって暴れてるイメージしかないけど，実は落ち着いている曲もある．"
   },
     {
     id: 21,
@@ -372,16 +372,16 @@ let songs = [
     releaseYear: 2022,
     mood: "ポップ",
     isFavorite: true,
-    memo: "明るく元気な曲"
+    memo: "運動会とかで使われてるイメージ！ダンスがキャッチーです．"
   },
   {
     id: 22,
     title: "仮契約のシンデレラ",
     artist: "私立恵比寿中学",
     releaseYear: 2013,
-    mood: "エモい",
+    mood: "ポップ",
     isFavorite: false,
-    memo: "切ない雰囲気の曲"
+    memo: "Tiktokで使われて再流行．スターダストってすごい．"
   },
   {
     id: 23,
@@ -390,32 +390,32 @@ let songs = [
     releaseYear: 2026,
     mood: "かっこいい",
     isFavorite: true,
-    memo: "ダンスが印象的な曲"
+    memo: "日本武道館決定しましたね．歌い出しで毎回感動します．"
   },
   {
     id: 24,
-    title: "愛MUST BE",
-    artist: "櫻坂46",
+    title: "YOU",
+    artist: "KAT-TUN",
     releaseYear: 2026,
-    mood: "かわいい",
+    mood: "落ち着く",
     isFavorite: false,
-    memo: "かわいらしい曲"
+    memo: "解散しちゃったけどいい曲ですね．"
   },
   {
     id: 25,
     title: "Golden Sun",
     artist: "ONE N' ONLY",
     releaseYear: 2026,
-    mood: "落ち着く",
+    mood: "ポップ",
     isFavorite: false,
-    memo: "ゆったり聴ける曲"
+    memo: "いつ聞いても気分が上がる曲です！落ち込んだら聴きましょう！"
   }
 ];
 
 let nextSongId = 26;
 
 app.get("/songs", (req, res) => {
-  res.render("songs/index", { songs: songs });
+  res.redirect("/songs/recommend");
 });
 
 app.get("/songs/create", (req, res) => {
@@ -427,7 +427,6 @@ app.post("/songs", (req, res) => {
     id: nextSongId++,
     title: req.body.title,
     artist: req.body.artist,
-    genre: req.body.genre,
     releaseYear: Number(req.body.releaseYear),
     mood: req.body.mood,
     isFavorite: req.body.isFavorite === "true",
@@ -436,6 +435,23 @@ app.post("/songs", (req, res) => {
 
   songs.push(song);
   res.redirect("/songs");
+});
+
+app.get("/songs/recommend", (req, res) => {
+  const selectedMood = req.query.mood;
+
+  let recommendedSongs = [];
+
+  if (selectedMood) {
+    recommendedSongs = songs
+      .filter(s => s.mood === selectedMood)
+      .slice(0, 5);
+  }
+
+  res.render("songs/recommend", {
+    selectedMood: selectedMood,
+    recommendedSongs: recommendedSongs
+  });
 });
 
 app.get("/songs/:id", (req, res) => {
@@ -468,30 +484,12 @@ app.post("/songs/update/:id", (req, res) => {
 
   song.title = req.body.title;
   song.artist = req.body.artist;
-  song.genre = req.body.genre;
   song.releaseYear = Number(req.body.releaseYear);
   song.mood = req.body.mood;
   song.isFavorite = req.body.isFavorite === "true";
   song.memo = req.body.memo;
 
   res.redirect("/songs");
-});
-
-app.get("/songs/recommend", (req, res) => {
-  const selectedMood = req.query.mood;
-
-  let recommendedSongs = [];
-
-  if (selectedMood) {
-    recommendedSongs = songs
-      .filter(s => s.mood === selectedMood)
-      .slice(0, 5);
-  }
-
-  res.render("songs/recommend", {
-    selectedMood: selectedMood,
-    recommendedSongs: recommendedSongs
-  });
 });
 
 app.get("/songs/delete/:id", (req, res) => {
