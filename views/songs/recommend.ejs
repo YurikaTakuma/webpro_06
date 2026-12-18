@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>おすすめ楽曲</title>
+</head>
+<body>
+  <h1>🎵 あなたにおすすめのアイドル楽曲</h1>
+
+  <p>今の気分に合わせて、ぴったりの5曲を紹介します！</p>
+
+  <h2>どんな曲が聴きたいですか？</h2>
+
+  <form action="/songs/recommend" method="GET">
+    <select name="mood">
+      <option value="ポップ">明るくポップな曲</option>
+      <option value="エモい">エモくて切ない曲</option>
+      <option value="かっこいい">かっこいい曲</option>
+      <option value="かわいい">かわいい曲</option>
+      <option value="落ち着く">落ち着く曲</option>
+    </select>
+
+    <button type="submit">おすすめを見る</button>
+  </form>
+
+  <% if (selectedMood) { %>
+    <h2>「<%= selectedMood %>」な曲が聴きたいあなたへ！</h2>
+
+    <% if (recommendedSongs.length > 0) { %>
+      <p>あなたにおすすめの楽曲はこちら！</p>
+
+      <ol>
+        <% recommendedSongs.forEach((song) => { %>
+          <li>
+            <a href="/songs/<%= song.id %>">
+              <%= song.title %>
+            </a>
+            - <%= song.artist %>
+          </li>
+        <% }); %>
+      </ol>
+    <% } else { %>
+      <p>まだこの雰囲気の楽曲が登録されていません。</p>
+    <% } %>
+  <% } %>
+
+  <a href="/songs">楽曲一覧に戻る</a>
+</body>
+</html>
