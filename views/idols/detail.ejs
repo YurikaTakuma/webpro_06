@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>アイドル詳細</title>
+</head>
+<body>
+  <h1>アイドル詳細</h1>
+
+  <h2><%= idol.name %></h2>
+
+  <p>所属グループ：<%= idol.group %></p>
+  <p>誕生日：<%= idol.birthday %></p>
+  <p>プロフィール：<%= idol.profile %></p>
+  <p>お気に入り：<%= idol.isFavorite ? "はい" : "いいえ" %></p>
+  <p>メモ：<%= idol.memo %></p>
+
+  <p><a href="/idols">一覧に戻る</a></p>
+</body>
+</html>

@@ -497,6 +497,82 @@ app.get("/songs/delete/:id", (req, res) => {
   res.redirect("/songs");
 });
 
+// アイドル管理システム
+
+let idols = [
+  {
+    id: 1,
+    group: "＝LOVE",
+    name: "佐々木舞香",
+    birthday: "2000-01-21",
+    profile: "＝LOVEのメンバー",
+    isFavorite: true,
+    memo: "歌声が魅力的"
+  },
+  {
+    id: 2,
+    group: "≠ME",
+    name: "鈴木瞳美",
+    birthday: "2001-04-13",
+    profile: "≠MEのメンバー",
+    isFavorite: true,
+    memo: "表情が魅力的"
+  },
+  {
+    id: 3,
+    group: "≒JOY",
+    name: "江角怜音",
+    birthday: "2005-04-26",
+    profile: "≒JOYのメンバー",
+    isFavorite: false,
+    memo: "パフォーマンスが魅力的"
+  }
+];
+
+let nextIdolId = 4;
+
+// アイドル一覧
+app.get("/idols", (req, res) => {
+  res.render("idols/index", {
+    idols: idols
+  });
+});
+
+// アイドル新規登録
+app.get("/idols/create", (req, res) => {
+  res.render("idols/create");
+});
+
+app.post("/idols", (req, res) => {
+  const newIdol = {
+    id: nextIdolId,
+    group: req.body.group,
+    name: req.body.name,
+    birthday: req.body.birthday,
+    profile: req.body.profile,
+    isFavorite: req.body.isFavorite === "true",
+    memo: req.body.memo
+  };
+
+  idols.push(newIdol);
+  nextIdolId++;
+
+  res.redirect("/idols");
+});
+
+// アイドル詳細
+app.get("/idols/:id", (req, res) => {
+  const idol = idols.find(i => i.id === Number(req.params.id));
+
+  if (!idol) {
+    return res.status(404).send("アイドルが見つかりません");
+  }
+
+  res.render("idols/detail", {
+    idol: idol
+  });
+});
+
 app.listen(8080, () => {
   console.log("サーバーが起動しました");
 });

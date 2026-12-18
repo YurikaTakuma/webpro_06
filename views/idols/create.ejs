@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>アイドル新規登録</title>
+</head>
+<body>
+  <h1>アイドル新規登録</h1>
+
+  <form action="/idols" method="POST">
+    <p>
+      グループ名：
+      <input type="text" name="group" required>
+    </p>
+
+    <p>
+      名前：
+      <input type="text" name="name" required>
+    </p>
+
+    <p>
+      誕生日：
+      <input type="date" name="birthday">
+    </p>
+
+    <p>
+      プロフィール：
+      <textarea name="profile"></textarea>
+    </p>
+
+    <p>
+      お気に入り：
+      <select name="isFavorite">
+        <option value="true">はい</option>
+        <option value="false">いいえ</option>
+      </select>
+    </p>
+
+    <p>
+      メモ：
+      <textarea name="memo"></textarea>
+    </p>
+
+    <button type="submit">登録する</button>
+  </form>
+
+  <p><a href="/idols">一覧に戻る</a></p>
+</body>
+</html>
