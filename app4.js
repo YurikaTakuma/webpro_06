@@ -184,4 +184,321 @@ app.get("/tasks/delete/:id", (req, res) => {
   res.redirect("/tasks");
 });
 
-app.listen(8080, () => console.log("Example app listening on port 8080!"));
+let songs = [
+  {
+    id: 1,
+    title: "あの子コンプレックス",
+    artist: "＝LOVE",
+    releaseYear: 2022,
+    mood: "ポップ",
+    isFavorite: true,
+    memo: "明るく元気な曲"
+  },
+  {
+    id: 2,
+    title: "ロックスター様",
+    artist: "≒joy",
+    releaseYear: 2026,
+    mood: "エモい",
+    isFavorite: false,
+    memo: "切ない雰囲気の曲"
+  },
+  {
+    id: 3,
+    title: "愛くださいませ",
+    artist: "≠ME",
+    releaseYear: 2026,
+    mood: "かっこいい",
+    isFavorite: true,
+    memo: "ダンスが印象的な曲"
+  },
+  {
+    id: 4,
+    title: "かわいいだけじゃだめですか？",
+    artist: "CUTIE STREET",
+    releaseYear: 2025,
+    mood: "かわいい",
+    isFavorite: false,
+    memo: "かわいらしい曲"
+  },
+  {
+    id: 5,
+    title: "わたしの一番かわいいところ",
+    artist: "FRUITS ZIPPER",
+    releaseYear: 2022,
+    mood: "落ち着く",
+    isFavorite: false,
+    memo: "ゆったり聴ける曲"
+  }
+{
+    id: 6,
+    title: "Yes!東京",
+    artist: "Ebidan",
+    releaseYear: 2026,
+    mood: "ポップ",
+    isFavorite: true,
+    memo: "明るく元気な曲"
+  },
+  {
+    id: 7,
+    title: "3XL",
+    artist: "Number_i",
+    releaseYear: 2026,
+    mood: "エモい",
+    isFavorite: false,
+    memo: "切ない雰囲気の曲"
+  },
+  {
+    id: 8,
+    title: "#ラブコード",
+    artist: "iLife!",
+    releaseYear: 2025,
+    mood: "かっこいい",
+    isFavorite: true,
+    memo: "ダンスが印象的な曲"
+  },
+  {
+    id: 9,
+    title: "倍々FIGHT!",
+    artist: "CANDY TUNE",
+    releaseYear: 2025,
+    mood: "かわいい",
+    isFavorite: false,
+    memo: "かわいらしい曲"
+  },
+  {
+    id: 10,
+    title: "愛のかたまり",
+    artist: "DOMOTO",
+    releaseYear: 2001,
+    mood: "落ち着く",
+    isFavorite: false,
+    memo: "ゆったり聴ける曲"
+  }
+  {
+    id: 11,
+    title: "ダイヤモンドスマイル",
+    artist: "なにわ男子",
+    releaseYear: 2022,
+    mood: "ポップ",
+    isFavorite: true,
+    memo: "明るく元気な曲"
+  },
+  {
+    id: 12,
+    title: "RUN",
+    artist: "Sexy Zone",
+    releaseYear: 2020,
+    mood: "エモい",
+    isFavorite: false,
+    memo: "切ない雰囲気の曲"
+  },
+  {
+    id: 13,
+    title: "シンデレラガール",
+    artist: "king & prince",
+    releaseYear: 2029,
+    mood: "かっこいい",
+    isFavorite: true,
+    memo: "ダンスが印象的な曲"
+  },
+  {
+    id: 14,
+    title: "DEAR MY LOVER",
+    artist: "Hey! Say! JUMP",
+    releaseYear: 2023,
+    mood: "かわいい",
+    isFavorite: false,
+    memo: "かわいらしい曲"
+  },
+  {
+    id: 15,
+    title: "ラブリーズン",
+    artist: "原因は自分にある．",
+    releaseYear: 2026,
+    mood: "落ち着く",
+    isFavorite: false,
+    memo: "ゆったり聴ける曲"
+  },
+  {
+    id: 16,
+    title: "アイドルパワー",
+    artist: "M!LK",
+    releaseYear: 2026,
+    mood: "ポップ",
+    isFavorite: true,
+    memo: "明るく元気な曲"
+  },
+  {
+    id: 17,
+    title: "初恋サイダー",
+    artist: "Buono!",
+    releaseYear: 2012,
+    mood: "エモい",
+    isFavorite: false,
+    memo: "切ない雰囲気の曲"
+  },
+  {
+    id: 18,
+    title: "ミチシルベ",
+    artist: "IMP.",
+    releaseYear: 2024,
+    mood: "かっこいい",
+    isFavorite: true,
+    memo: "ダンスが印象的な曲"
+  },
+  {
+    id: 19,
+    title: "One Love",
+    artist: "嵐",
+    releaseYear: 2025,
+    mood: "かわいい",
+    isFavorite: false,
+    memo: "かわいらしい曲"
+  },
+  {
+    id: 20,
+    title: "青春アミーゴ",
+    artist: "修二と彰",
+    releaseYear: 2005,
+    mood: "落ち着く",
+    isFavorite: false,
+    memo: "ゆったり聴ける曲"
+  },
+    {
+    id: 21,
+    title: "ブラザービート",
+    artist: "Snow Man",
+    releaseYear: 2022,
+    mood: "ポップ",
+    isFavorite: true,
+    memo: "明るく元気な曲"
+  },
+  {
+    id: 22,
+    title: "仮契約のシンデレラ",
+    artist: "私立恵比寿中学",
+    releaseYear: 2013,
+    mood: "エモい",
+    isFavorite: false,
+    memo: "切ない雰囲気の曲"
+  },
+  {
+    id: 23,
+    title: "ビリビリラブゲーム",
+    artist: "のんふぃく！",
+    releaseYear: 2026,
+    mood: "かっこいい",
+    isFavorite: true,
+    memo: "ダンスが印象的な曲"
+  },
+  {
+    id: 24,
+    title: "愛MUST BE",
+    artist: "櫻坂46",
+    releaseYear: 2026,
+    mood: "かわいい",
+    isFavorite: false,
+    memo: "かわいらしい曲"
+  },
+  {
+    id: 25,
+    title: "Golden Sun",
+    artist: "ONE N' ONLY",
+    releaseYear: 2026,
+    mood: "落ち着く",
+    isFavorite: false,
+    memo: "ゆったり聴ける曲"
+  }
+];
+
+let nextSongId = 26;
+
+app.get("/songs", (req, res) => {
+  res.render("songs/index", { songs: songs });
+});
+
+app.get("/songs/create", (req, res) => {
+  res.render("songs/create");
+});
+
+app.post("/songs", (req, res) => {
+  const song = {
+    id: nextSongId++,
+    title: req.body.title,
+    artist: req.body.artist,
+    genre: req.body.genre,
+    releaseYear: Number(req.body.releaseYear),
+    mood: req.body.mood,
+    isFavorite: req.body.isFavorite === "true",
+    memo: req.body.memo
+  };
+
+  songs.push(song);
+  res.redirect("/songs");
+});
+
+app.get("/songs/:id", (req, res) => {
+  const song = songs.find(s => s.id === Number(req.params.id));
+
+  if (!song) {
+    return res.status(404).send("楽曲が見つかりません");
+  }
+
+  res.render("songs/detail", { song: song });
+});
+
+
+app.get("/songs/edit/:id", (req, res) => {
+  const song = songs.find(s => s.id === Number(req.params.id));
+
+  if (!song) {
+    return res.status(404).send("楽曲が見つかりません");
+  }
+
+  res.render("songs/edit", { song: song });
+});
+
+app.post("/songs/update/:id", (req, res) => {
+  const song = songs.find(s => s.id === Number(req.params.id));
+
+  if (!song) {
+    return res.status(404).send("楽曲が見つかりません");
+  }
+
+  song.title = req.body.title;
+  song.artist = req.body.artist;
+  song.genre = req.body.genre;
+  song.releaseYear = Number(req.body.releaseYear);
+  song.mood = req.body.mood;
+  song.isFavorite = req.body.isFavorite === "true";
+  song.memo = req.body.memo;
+
+  res.redirect("/songs");
+});
+
+app.get("/songs/recommend", (req, res) => {
+  const selectedMood = req.query.mood;
+
+  let recommendedSongs = [];
+
+  if (selectedMood) {
+    recommendedSongs = songs
+      .filter(s => s.mood === selectedMood)
+      .slice(0, 5);
+  }
+
+  res.render("songs/recommend", {
+    selectedMood: selectedMood,
+    recommendedSongs: recommendedSongs
+  });
+});
+
+app.get("/songs/delete/:id", (req, res) => {
+  songs = songs.filter(s => s.id !== Number(req.params.id));
+  res.redirect("/songs");
+});
+
+app.listen(8080, () => {
+  console.log("サーバーが起動しました");
+});
