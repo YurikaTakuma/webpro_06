@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>楽曲の編集</title>
+</head>
+<body>
+  <h1>楽曲の編集</h1>
+
+  <form action="/songs/update/<%= song.id %>" method="POST">
+    <p>
+      曲名：
+      <input type="text" name="title" value="<%= song.title %>" required>
+    </p>
+
+    <p>
+      アーティスト：
+      <input type="text" name="artist" value="<%= song.artist %>" required>
+    </p>
+
+    <p>
+      ジャンル：
+      <input type="text" name="genre" value="<%= song.genre %>">
+    </p>
+
+    <p>
+      発売年：
+      <input type="number" name="releaseYear" value="<%= song.releaseYear %>">
+    </p>
+
+    <p>
+      曲の雰囲気：
+      <select name="mood">
+        <option value="ポップ" <%= song.mood === "ポップ" ? "selected" : "" %>>ポップ</option>
+        <option value="エモい" <%= song.mood === "エモい" ? "selected" : "" %>>エモい</option>
+        <option value="かっこいい" <%= song.mood === "かっこいい" ? "selected" : "" %>>かっこいい</option>
+        <option value="かわいい" <%= song.mood === "かわいい" ? "selected" : "" %>>かわいい</option>
+        <option value="落ち着く" <%= song.mood === "落ち着く" ? "selected" : "" %>>落ち着く</option>
+      </select>
+    </p>
+
+    <p>
+      お気に入り：
+      <input type="checkbox" name="isFavorite" value="true"
+        <%= song.isFavorite ? "checked" : "" %>>
+    </p>
+
+    <p>
+      メモ：
+      <textarea name="memo"><%= song.memo %></textarea>
+    </p>
+
+    <button type="submit">更新</button>
+  </form>
+
+  <a href="/songs/<%= song.id %>">詳細に戻る</a>
+</body>
+</html>
