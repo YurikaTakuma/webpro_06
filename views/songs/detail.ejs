@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>楽曲詳細</title>
+</head>
+<body>
+  <h1>楽曲詳細</h1>
+
+  <h2><%= song.title %></h2>
+
+  <p>アーティスト：<%= song.artist %></p>
+  <p>ジャンル：<%= song.genre %></p>
+  <p>発売年：<%= song.releaseYear %></p>
+  <p>曲の雰囲気：<%= song.mood %></p>
+  <p>メモ：<%= song.memo %></p>
+
+  <p>
+    お気に入り：
+    <%= song.isFavorite ? "❤️ お気に入り" : "お気に入りではない" %>
+  </p>
+
+  <a href="/songs/edit/<%= song.id %>">編集</a>
+
+  <a href="/songs/delete/<%= song.id %>"
+     onclick="return confirm('本当に削除しますか？')">
+    削除
+  </a>
+
+  <br>
+  <a href="/songs">一覧に戻る</a>
+</body>
+</html>

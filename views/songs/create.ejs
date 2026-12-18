@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>楽曲の新規登録</title>
+</head>
+<body>
+  <h1>新しい楽曲を追加</h1>
+
+  <form action="/songs" method="POST">
+    <p>
+      曲名：
+      <input type="text" name="title" required>
+    </p>
+
+    <p>
+      アーティスト：
+      <input type="text" name="artist" required>
+    </p>
+
+    <p>
+      ジャンル：
+      <input type="text" name="genre">
+    </p>
+
+    <p>
+      発売年：
+      <input type="number" name="releaseYear">
+    </p>
+
+    <p>
+      曲の雰囲気：
+      <select name="mood">
+        <option value="ポップ">ポップ</option>
+        <option value="エモい">エモい</option>
+        <option value="かっこいい">かっこいい</option>
+        <option value="かわいい">かわいい</option>
+        <option value="落ち着く">落ち着く</option>
+      </select>
+    </p>
+
+    <p>
+      お気に入り：
+      <input type="checkbox" name="isFavorite" value="true">
+    </p>
+
+    <p>
+      メモ：
+      <textarea name="memo"></textarea>
+    </p>
+
+    <button type="submit">登録</button>
+  </form>
+
+  <a href="/songs">一覧に戻る</a>
+</body>
+</html>
